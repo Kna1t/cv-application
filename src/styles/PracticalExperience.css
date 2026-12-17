@@ -1,0 +1,33 @@
+.practical-experience {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.practical-experience__title {
+  grid-column: 1 / -1;
+
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.practical-experience__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+
+  p {
+    color: var(--text-muted);
+  }
+}
+
+.practical-experience__label {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}

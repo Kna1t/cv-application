@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Slab:wght@700&display=swap');
+
+.preview {
+  background-color: var(--bg-preview);
+
+  padding: 2rem;
+
+  border-radius: 1rem;
+  border: 1.5px solid var(--border-color);
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  width: 100vh;
+}
+
+.resume {
+  background-color: var(--bg-surface);
+  height: 100%;
+
+  padding: 3rem 2rem 1rem;
+
+  p {
+    color: var(--text-muted);
+  }
+}
+
+.resume__header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  h1 {
+    font-family: 'Slab Serif', Georgia, serif;
+    font-weight: 700;
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  p {
+    font-size: 1.3rem;
+    font-weight: 400;
+    padding-bottom: 3rem;
+  }
+}
+
+.resume__section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  font-size: 1.3rem;
+
+  padding-bottom: 3rem;
+
+  overflow-wrap: anywhere;
+
+  h2 {
+    font-size: 2rem;
+    font-family: sans-serif;
+    letter-spacing: 0.04em;
+    font-weight: 600;
+
+    border-bottom: 1px solid var(--border-color);
+  }
+}
+
+.resume__section-university {
+  display: flex;
+  justify-content: space-between;
+}
+
+.resume__section-company {
+  display: flex;
+  justify-content: space-between;
+}
